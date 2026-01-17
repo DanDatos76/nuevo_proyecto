@@ -1,0 +1,229 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-page: #f6f8fb;
+  --bg-card: #ffffff;
+  --text-primary: #0b1324;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --blue: #3b6cff;
+  --blue-bg: #e9efff;
+  --orange: #f59e0b;
+  --orange-bg: #fff3db;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.app-root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.main {
+  padding: 32px 48px;
+}
+
+/* Header spacing expectation */
+
+.main > .content {
+  margin-top: 8px;
+}
+
+/* Titles */
+
+.content h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+/* Stats */
+
+.stats {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.card-value {
+  margin-top: 6px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.card-sub {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Calendar */
+
+.calendar {
+  margin-top: 32px;
+  background-color: var(--bg-card);
+  border-radius: 18px;
+  padding: 26px 28px 10px;
+  box-shadow: var(--shadow);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.calendar-header span {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.calendar-table {
+  width: 100%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 90px 1fr 140px;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+
+.row.header {
+  border-top: none;
+  padding-top: 0;
+  padding-bottom: 14px;
+}
+
+.row.header span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.row > span:first-child {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.row strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.row small {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Status badges */
+
+.status {
+  justify-self: flex-end;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-transform: lowercase;
+}
+
+.status.process {
+  background-color: var(--blue-bg);
+  color: var(--blue);
+}
+
+.status.pending {
+  background-color: var(--orange-bg);
+  color: var(--orange);
+}
+
+/* Card internal layout */
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-bottom {
+  margin-top: 10px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.card-number {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Icons */
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.icon.blue {
+  background-color: #e9efff;
+}
+
+.icon.orange {
+  background-color: #fff3db;
+}
+
+.icon.green {
+  background-color: #e7f7ee;
+}
+
+.icon.purple {
+  background-color: #f1eaff;
+}
+
